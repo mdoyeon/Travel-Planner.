@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>항공권 검색 | Travel Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__nav">
+            <a href="index.html" class="header__logo">Travel Planner</a>
+            <nav class="header__menu">
+                <a href="index.html" class="header__link">홈</a>
+                <a href="flights.html" class="header__link header__link--active">항공권</a>
+                <a href="stays.html" class="header__link">숙소</a>
+                <a href="planner.html" class="header__link">일정</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="section-title">항공권 검색 결과</h2>
+            
+            <div class="flight-list">
+                <article class="flight-card">
+                    <img class="flight-card__image" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05" alt="Airplane">
+                    <div class="flight-card__info">
+                        <div>
+                            <h3 class="flight-card__route">서울 → 도쿄</h3>
+                            <p class="flight-card__time">08:30 - 11:00</p>
+                        </div>
+                        <div class="flight-card__action">
+                            <p class="flight-card__price">₩320,000</p>
+                            <button class="button button--primary">예약하기</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="flight-card">
+                    <img class="flight-card__image" src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde" alt="Airplane">
+                    <div class="flight-card__info">
+                        <div>
+                            <h3 class="flight-card__route">서울 → 도쿄</h3>
+                            <p class="flight-card__time">12:20 - 14:40</p>
+                        </div>
+                        <div class="flight-card__action">
+                            <p class="flight-card__price">₩280,000</p>
+                            <button class="button button--primary">예약하기</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__logo">Travel Planner</div>
+            <p class="footer__copyright">&copy; 2026 Travel Planner. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
